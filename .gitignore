@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.idea/
+.vscode/
+venv/
+.venv/
+*.log
+geckodriver.log
+Thumbs.db
+.DS_Store
